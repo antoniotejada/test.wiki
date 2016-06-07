@@ -1,9 +1,10 @@
-#Introduction
+# Introduction
 ## Goals
 # Motivation
-- Problems with standard benchmarks
--- Vendor optimizations
--- Lack of meaningful
+## Problems with standard benchmarks
+### uBechmarks vs. Benchmarks
+### Vendor optimizations
+### Lack of meaningful
 # Existing Solutions
 ## apitrace
 ## VOGL
@@ -11,12 +12,12 @@
 # Proposal
 ## GPUs
 ### Mobile GPUs
-# System On a Chip
-# Android
-# OpenGL
-## OpenGL ES
-# Python
-## RunSnakeRun
+## System On a Chip
+## Android
+## OpenGL
+### OpenGL ES
+## Python
+### RunSnakeRun
 # Trace Code Generator
 ## Android Tracer for OpenGL ES
 ### Google’s Protobuf
